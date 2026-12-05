@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>学习园地</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/cardsfx.css">
+  <link rel="stylesheet" href="css/fx3d.css">
+  <script charset="UTF-8" id="LA_COLLECT" src="//sdk.51.la/js-sdk-pro.min.js"></script>
+  <script>LA.init({id:"3R5Qe8brjga8KpHP",ck:"3R5Qe8brjga8KpHP",autoTrack:true})</script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/"><img class="brand-logo" src="logo.png" alt="学习园地"></a>
+    <nav class="nav">
+      <a class="nav-tab" href="#/" data-nav="home"><span class="nav-icon" aria-hidden="true">🏠</span>首页</a>
+      <a class="nav-tab" href="#/favorites" data-nav="favorites"><span class="nav-icon" aria-hidden="true">❤️</span>收藏</a>
+    </nav>
+    <input id="search-input" class="search" type="search" placeholder="搜索标题…" aria-label="搜索">
+  </header>
+
+  <main id="app" class="app">
+    <div class="loading">加载中…</div>
+  </main>
+
+  
+  <footer class="site-footer">
+    <p class="copyright">
+      本站内容部分来自网络搜集，部分为个人收藏与原创摄影，仅供个人阅览，不作商业用途。其中，<strong>本人原创拍摄的照片及视频，未经书面许可，禁止转载、摘编或用于任何商业用途。</strong>如涉版权问题，请联系本站删除！
+    </p>
+    <!-- 联系邮箱为占位：取得后同时替换下方链接的 mailto 地址与链接文字（共两处） 
+    <a href="mailto:xxxxxx@example.com">xxxxxx@example.com</a>-->
+    <a class="police" href="https://beian.mps.gov.cn/#/query/webSearch?code=41072702000371" target="_blank" rel="noopener"><img class="police-icon" src="assets/police.png" alt="" aria-hidden="true">豫公网安备41072702000371号</a>
+    <a class="icp" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">豫ICP备2026045618号-1</a>
+  </footer>
+
+  <section id="video-stage" class="video-stage hidden">
+    <video id="video-el" controls></video>
+    <button id="video-close" class="video-close" title="收起">✕</button>
+  </section>
+
+  <div id="player-bar" class="player-bar hidden">
+    <div class="pb-mini">
+      <button id="pb-mini-play" title="播放/暂停">▶</button>
+      <div id="pb-mini-title" class="pb-mini-title" title="播放/暂停"></div>
+      <button id="pb-mini-next" title="下一曲">⏭</button>
+      <button id="pb-mini-fav" title="收藏">♡</button>
+      <button id="pb-expand" title="展开更多控件" aria-expanded="false">▲</button>
+    </div>
+    <div class="pb-full">
+      <div class="pf-head pf-only">
+        <button id="pb-collapse" title="收起播放条">⬇ 收起</button>
+        <span id="pb-mode" class="pf-mode"></span>
+      </div>
+      <div class="pf-cover-wrap" id="pf-cover-wrap">
+        <img id="pb-cover" class="pb-cover" src="assets/placeholder.svg" alt="">
+        <span id="pf-cover-play" class="pf-cover-play pf-only" aria-hidden="true">▶</span>
+      </div>
+      <div class="pb-info">
+        <div id="pb-title" class="pb-title"></div>
+        <div id="pb-meta" class="pb-meta"></div>
+      </div>
+      <div class="pb-progress">
+        <span id="pb-cur">0:00</span>
+        <input id="pb-seek" type="range" min="0" max="1000" value="0" title="进度">
+        <span id="pb-dur">0:00</span>
+      </div>
+      <div id="pf-lyrics" class="pf-lyrics pf-only"></div>
+      <div class="pb-controls">
+        <button id="pb-loop" class="pf-loop" title="循环：关">🔁</button>
+        <button id="pb-prev" title="上一曲">⏮</button>
+        <button id="pb-play" title="播放/暂停">▶</button>
+        <button id="pb-next" title="下一曲">⏭</button>
+      </div>
+      <div class="pb-extra">
+        <button id="pb-resume" title="断点续播：关">↻</button>
+        <input id="pb-volume" type="range" min="0" max="100" value="100" title="音量">
+        <button id="pb-fav" title="收藏">♡</button>
+        <button id="pb-mute" class="pf-only" title="静音">🔊</button>
+      </div>
+    </div>
+    <div id="pb-mini-line" class="pb-mini-line" aria-hidden="true"></div>
+  </div>
+
+  <button id="to-top" class="to-top" title="回到顶部" aria-label="回到顶部">⬆️</button>
+
+  <audio id="audio-el"></audio>
+  <script src="vendor/vanilla-tilt.min.js" defer></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

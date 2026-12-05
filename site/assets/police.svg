@@ -1,0 +1,5 @@
+<!-- 公安联网备案警徽图标（占位）：正式备案通过后，用官方提供的警徽图替换本文件（官方为 png 时改 index.html 的 src 后缀即可） -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">
+  <path d="M12 1.7 21.2 4.7v6.2c0 5.7-3.8 10.6-9.2 12.4C6.6 21.5 2.8 16.6 2.8 10.9V4.7z" fill="#c8a24a"/>
+  <path d="M12 6.1l1.65 3.35 3.7.54-2.68 2.6.63 3.68L12 14.53l-3.3 1.74.63-3.68-2.68-2.6 3.7-.54z" fill="#fffaf0"/>
+</svg>

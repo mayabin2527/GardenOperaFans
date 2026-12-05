@@ -1,0 +1,324 @@
+{
+ "generatedAt": "2026-08-28T16:07:35.831Z",
+ "stats": {
+  "total": 20,
+  "audio": 16,
+  "video": 4
+ },
+ "categories": [
+  {
+   "name": "京剧",
+   "count": 3
+  },
+  {
+   "name": "豫剧",
+   "count": 3
+  },
+  {
+   "name": "越剧",
+   "count": 3
+  },
+  {
+   "name": "黄梅戏",
+   "count": 3
+  },
+  {
+   "name": "图片演示",
+   "count": 3
+  },
+  {
+   "name": "川剧",
+   "count": 2
+  },
+  {
+   "name": "昆曲",
+   "count": 2
+  },
+  {
+   "name": "秦腔",
+   "count": 2
+  },
+  {
+   "name": "评剧",
+   "count": 2
+  }
+ ],
+ "items": [
+  {
+   "id": "35278bf6",
+   "title": "贵妃醉酒-严凤英-0008",
+   "category": "京剧",
+   "type": "audio",
+   "url": "/media/%E4%BA%AC%E5%89%A7/%E8%B4%B5%E5%A6%83%E9%86%89%E9%85%92-%E4%B8%A5%E5%87%A4%E8%8B%B1-0008.mp3",
+   "cover": null,
+   "size": 1024,
+   "mtime": 1787933255,
+   "duration": 558,
+   "created": 1787758186
+  },
+  {
+   "id": "83c48576",
+   "title": "贵妃醉酒-新凤霞-0016",
+   "category": "京剧",
+   "type": "audio",
+   "url": "/media/%E4%BA%AC%E5%89%A7/%E8%B4%B5%E5%A6%83%E9%86%89%E9%85%92-%E6%96%B0%E5%87%A4%E9%9C%9E-0016.mp3",
+   "cover": null,
+   "size": 1024,
+   "mtime": 1787933255,
+   "duration": 462,
+   "created": 1787615727
+  },
+  {
+   "id": "312f768a",
+   "title": "贵妃醉酒-梅兰芳-0000",
+   "category": "京剧",
+   "type": "video",
+   "url": "/media/%E4%BA%AC%E5%89%A7/%E8%B4%B5%E5%A6%83%E9%86%89%E9%85%92-%E6%A2%85%E5%85%B0%E8%8A%B3-0000.mp4",
+   "cover": null,
+   "size": 1024,
+   "mtime": 1787933255,
+   "duration": 1518,
+   "created": 1787771971
+  },
+  {
+   "id": "6ae5c000",
+   "title": "白蛇传-常香玉-0007",
+   "category": "川剧",
+   "type": "audio",
+   "url": "/media/%E5%B7%9D%E5%89%A7/%E7%99%BD%E8%9B%87%E4%BC%A0-%E5%B8%B8%E9%A6%99%E7%8E%89-0007.mp3",
+   "cover": null,
+   "size": 1024,
+   "mtime": 1787933255,
+   "duration": 276,
+   "created": 1787892152
+  },
+  {
+   "id": "7f5ad2a3",
+   "title": "白蛇传-袁雪芬-0015",
+   "category": "川剧",
+   "type": "video",
+   "url": "/media/%E5%B7%9D%E5%89%A7/%E7%99%BD%E8%9B%87%E4%BC%A0-%E8%A2%81%E9%9B%AA%E8%8A%AC-0015.mp4",
+   "cover": null,
+   "size": 1024,
+   "mtime": 1787933255,
+   "duration": 720,
+   "created": 1787587901
+  },
+  {
+   "id": "6546186a",
+   "title": "穆桂英挂帅-常香玉-0013",
+   "category": "昆曲",
+   "type": "audio",
+   "url": "/media/%E6%98%86%E6%9B%B2/%E7%A9%86%E6%A1%82%E8%8B%B1%E6%8C%82%E5%B8%85-%E5%B8%B8%E9%A6%99%E7%8E%89-0013.mp3",
+   "cover": null,
+   "size": 1024,
+   "mtime": 1787933255,
+   "duration": 330,
+   "created": 1787626981
+  },
+  {
+   "id": "70c41bb3",
+   "title": "穆桂英挂帅-张火丁-0005",
+   "category": "昆曲",
+   "type": "video",
+   "url": "/media/%E6%98%86%E6%9B%B2/%E7%A9%86%E6%A1%82%E8%8B%B1%E6%8C%82%E5%B8%85-%E5%BC%A0%E7%81%AB%E4%B8%81-0005.mp4",
+   "cover": null,
+   "size": 1024,
+   "mtime": 1787933255,
+   "duration": 743,
+   "created": 1787693451
+  },
+  {
+   "id": "610a57f9",
+   "title": "锁麟囊-严凤英-0014",
+   "category": "秦腔",
+   "type": "audio",
+   "url": "/media/%E7%A7%A6%E8%85%94/%E9%94%81%E9%BA%9F%E5%9B%8A-%E4%B8%A5%E5%87%A4%E8%8B%B1-0014.mp3",
+   "cover": null,
+   "size": 1024,
+   "mtime": 1787933255,
+   "duration": 330,
+   "created": 1787513102
+  },
+  {
+   "id": "7d3ef7e3",
+   "title": "锁麟囊-梅兰芳-0006",
+   "category": "秦腔",
+   "type": "audio",
+   "url": "/media/%E7%A7%A6%E8%85%94/%E9%94%81%E9%BA%9F%E5%9B%8A-%E6%A2%85%E5%85%B0%E8%8A%B3-0006.mp3",
+   "cover": null,
+   "size": 1024,
+   "mtime": 1787933255,
+   "duration": 189,
+   "created": 1787621798
+  },
+  {
+   "id": "31307647",
+   "title": "梁山伯与祝英台-新凤霞-0004",
+   "category": "评剧",
+   "type": "audio",
+   "url": "/media/%E8%AF%84%E5%89%A7/%E6%A2%81%E5%B1%B1%E4%BC%AF%E4%B8%8E%E7%A5%9D%E8%8B%B1%E5%8F%B0-%E6%96%B0%E5%87%A4%E9%9C%9E-0004.mp3",
+   "cover": null,
+   "size": 1024,
+   "mtime": 1787933255,
+   "duration": 597,
+   "created": 1787861422
+  },
+  {
+   "id": "9a27d373",
+   "title": "梁山伯与祝英台-梅兰芳-0012",
+   "category": "评剧",
+   "type": "audio",
+   "url": "/media/%E8%AF%84%E5%89%A7/%E6%A2%81%E5%B1%B1%E4%BC%AF%E4%B8%8E%E7%A5%9D%E8%8B%B1%E5%8F%B0-%E6%A2%85%E5%85%B0%E8%8A%B3-0012.mp3",
+   "cover": null,
+   "size": 1024,
+   "mtime": 1787933255,
+   "duration": 275,
+   "created": 1787900592
+  },
+  {
+   "id": "7181ee1b",
+   "title": "霸王别姬-常香玉-0001",
+   "category": "豫剧",
+   "type": "audio",
+   "url": "/media/%E8%B1%AB%E5%89%A7/%E9%9C%B8%E7%8E%8B%E5%88%AB%E5%A7%AC-%E5%B8%B8%E9%A6%99%E7%8E%89-0001.mp3",
+   "cover": null,
+   "size": 1024,
+   "mtime": 1787933255,
+   "duration": 198,
+   "created": 1787828796
+  },
+  {
+   "id": "8dc20e8d",
+   "title": "霸王别姬-张火丁-0017",
+   "category": "豫剧",
+   "type": "audio",
+   "url": "/media/%E8%B1%AB%E5%89%A7/%E9%9C%B8%E7%8E%8B%E5%88%AB%E5%A7%AC-%E5%BC%A0%E7%81%AB%E4%B8%81-0017.mp3",
+   "cover": null,
+   "size": 1024,
+   "mtime": 1787933255,
+   "duration": 713,
+   "created": 1787926152
+  },
+  {
+   "id": "7d523bb4",
+   "title": "霸王别姬-袁雪芬-0009",
+   "category": "豫剧",
+   "type": "audio",
+   "url": "/media/%E8%B1%AB%E5%89%A7/%E9%9C%B8%E7%8E%8B%E5%88%AB%E5%A7%AC-%E8%A2%81%E9%9B%AA%E8%8A%AC-0009.mp3",
+   "cover": null,
+   "size": 1024,
+   "mtime": 1787933255,
+   "duration": 882,
+   "created": 1787371548
+  },
+  {
+   "id": "9801b75e",
+   "title": "天仙配-常香玉-0019",
+   "category": "越剧",
+   "type": "audio",
+   "url": "/media/%E8%B6%8A%E5%89%A7/%E5%A4%A9%E4%BB%99%E9%85%8D-%E5%B8%B8%E9%A6%99%E7%8E%89-0019.mp3",
+   "cover": null,
+   "size": 1024,
+   "mtime": 1787933255,
+   "duration": 532,
+   "created": 1787540713
+  },
+  {
+   "id": "4740f0b5",
+   "title": "天仙配-张火丁-0011",
+   "category": "越剧",
+   "type": "audio",
+   "url": "/media/%E8%B6%8A%E5%89%A7/%E5%A4%A9%E4%BB%99%E9%85%8D-%E5%BC%A0%E7%81%AB%E4%B8%81-0011.mp3",
+   "cover": null,
+   "size": 1024,
+   "mtime": 1787933255,
+   "duration": 708,
+   "created": 1787666499
+  },
+  {
+   "id": "35a2873f",
+   "title": "天仙配-袁雪芬-0003",
+   "category": "越剧",
+   "type": "audio",
+   "url": "/media/%E8%B6%8A%E5%89%A7/%E5%A4%A9%E4%BB%99%E9%85%8D-%E8%A2%81%E9%9B%AA%E8%8A%AC-0003.mp3",
+   "cover": null,
+   "size": 1024,
+   "mtime": 1787933255,
+   "duration": 362,
+   "created": 1787642359
+  },
+  {
+   "id": "ee8f963b",
+   "title": "花木兰-严凤英-0002",
+   "category": "黄梅戏",
+   "type": "audio",
+   "url": "/media/%E9%BB%84%E6%A2%85%E6%88%8F/%E8%8A%B1%E6%9C%A8%E5%85%B0-%E4%B8%A5%E5%87%A4%E8%8B%B1-0002.mp3",
+   "cover": null,
+   "size": 1024,
+   "mtime": 1787933255,
+   "duration": 861,
+   "created": 1787838010
+  },
+  {
+   "id": "30be6f6e",
+   "title": "花木兰-新凤霞-0010",
+   "category": "黄梅戏",
+   "type": "video",
+   "url": "/media/%E9%BB%84%E6%A2%85%E6%88%8F/%E8%8A%B1%E6%9C%A8%E5%85%B0-%E6%96%B0%E5%87%A4%E9%9C%9E-0010.mp4",
+   "cover": null,
+   "size": 1024,
+   "mtime": 1787933255,
+   "duration": 682,
+   "created": 1787921153
+  },
+  {
+   "id": "da3d6bf2",
+   "title": "花木兰-梅兰芳-0018",
+   "category": "黄梅戏",
+   "type": "audio",
+   "url": "/media/%E9%BB%84%E6%A2%85%E6%88%8F/%E8%8A%B1%E6%9C%A8%E5%85%B0-%E6%A2%85%E5%85%B0%E8%8A%B3-0018.mp3",
+   "cover": null,
+   "size": 1024,
+   "mtime": 1787933255,
+   "duration": 307,
+   "created": 1787703784
+  },
+  {
+   "id": "bdb98c29",
+   "title": "示例图片-红金",
+   "category": "图片演示",
+   "type": "image",
+   "url": "/demo-img/xiqu-1.png",
+   "cover": null,
+   "size": 2275,
+   "mtime": 1788325834,
+   "duration": null,
+   "created": 1788325834
+  },
+  {
+   "id": "ebe872d2",
+   "title": "示例图片-青蓝",
+   "category": "图片演示",
+   "type": "image",
+   "url": "/demo-img/xiqu-2.png",
+   "cover": null,
+   "size": 2368,
+   "mtime": 1788322234,
+   "duration": null,
+   "created": 1788322234
+  },
+  {
+   "id": "301e0c21",
+   "title": "示例图片-墨绿",
+   "category": "图片演示",
+   "type": "image",
+   "url": "/demo-img/xiqu-3.png",
+   "cover": null,
+   "size": 2539,
+   "mtime": 1788318634,
+   "duration": null,
+   "created": 1788318634
+  }
+ ]
+}

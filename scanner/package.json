@@ -1,0 +1,9 @@
+{
+  "name": "ximi-garden-scanner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "学习园地媒体文件夹扫描器",
+  "scripts": {
+    "test": "node --test \"test/*.test.js\""
+  }
+}

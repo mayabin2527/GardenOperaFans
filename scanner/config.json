@@ -1,0 +1,7 @@
+{
+  "mediaRoot": "D:\\xiqu-media",
+  "output": "..\\site\\index.json",
+  "baseUrl": "/media",
+  "ffprobe": "ffprobe",
+  "skipPrefix": "_"
+}
